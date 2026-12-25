@@ -1,0 +1,33 @@
+{
+ "n": 4175,
+ "name": "Senior Pet Care Planner",
+ "function": "Local planner for senior pet care with routine, tasks, deadlines and on-device reminders",
+ "palette": "#c4b5fd",
+ "layout": "split",
+ "port": 41750,
+ "defaults": [
+  14.0,
+  4.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  10.0,
+  1.67,
+  14.0,
+  28.57
+ ],
+ "inputs": [
+  "Planned senior-care routines",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 102 C28 78 18 58 18 40 a22 22 0 0 1 42-8 a22 22 0 0 1 42 8 c0 18-10 38-42 62Z\" fill=\"#c4b5fd\"/></svg>"
+}
