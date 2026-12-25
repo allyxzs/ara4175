@@ -1,0 +1,10 @@
+name: ara4175
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Senior Pet Care Planner — Local planner for senior pet care with routine, tasks, deadlines and on-device reminders (ARA 4175, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4175:
+    main: src/main.cr
